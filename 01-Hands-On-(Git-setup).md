@@ -1,14 +1,23 @@
+# Instalação e configuração do Git
+
 Neste primeiro _hands on_ é suposto instalar o git e fazer a primeira configuração.
 
-# Instalar o git
-## Windows
+## Instalar o git
+
+### Windows
+
 [https://git-scm.com/download/win](https://git-scm.com/download/win)
-## Mac
+
+### Mac
+
 [https://git-scm.com/download/mac](https://git-scm.com/download/mac)
-## Linux
+
+### Linux
+
 Instruções para diversas _distros_: [https://git-scm.com/download/linux](https://git-scm.com/download/linux)
 
-# Primeiro teste
+## Primeiro teste
+
 Para verificar que o git foi instalado com sucesso, abra um terminal e escreva `git`.
 
 O output do comando deverá ser algo semelhante:
@@ -33,10 +42,23 @@ work on the current change (see also: git help everyday)
 
    ...
 ```
-Se no terminal aparecer que o comando não é reconhecido ou não existe, então é porque a instalação não foi bem sucedida ou são necessárias configurações adicionais (como atualizar a variavel $PATH do sistema).
-# Primeira configuração
-O git tem uma ferramenta `git config` que permite configurar um leque diverso de coisas. Mas a primeira coisa a configurar no git é a própria identidade, que consiste do nome e e-mail. Esta informação é utilizada sempre que adicionamos snapshots ao repositório.
+
+Se no terminal aparecer que o comando não é reconhecido ou não existe, então é porque a instalação ou não foi bem sucedida ou são necessárias configurações adicionais (como atualizar a variavel $PATH do sistema, que varia de sistema para sistema).
+
+## Primeira configuração
+
+O git tem um comando `git config`, que permite configurar um leque diverso de coisas. Mas a primeira coisa a configurar no git é a própria identidade, que consiste do nome e e-mail. Esta informação é utilizada sempre que adicionamos conteúdo ao repositório.
+
 ```bash
-$ git config --global user.name "primeiro_nome ultimo_nome"
-$ git config --global user.email "exemplo@ieee.pt"
+$git config --global user.name "primeiro_nome ultimo_nome"
+$git config --global user.email "exemplo@ieee.pt"
+```
+
+Os comandos acima usam a flag `--global`, o que significa que afeta todos os repositórios locais. Por exemplo, a maioria dos repositórios no meu computador podem ser pessoais, então faz sentido fazer uma configuração global com o meu email pessoal que se reflete em todos esses repositórios. 
+
+Mas, se enventualmente tiver um ou outro repositório que fazem parte de uma empresa para a qual trabalho, então eu posso usar o email de trabalho nesses repositórios fazendo override às definições globais. Para isso, basta no terminal estar no diretório de um desses repositórios particulares e usar exatamente os mesmos comandos, mas sem a flag `--global`.
+
+```bash
+cd myOrganizationRepository
+$git config user.email "exemplo@fe.up.pt"
 ```
