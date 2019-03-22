@@ -1,7 +1,4 @@
-Bem vindos ao workshop de git & github 😄 
-
-# Recursos
-[PowerPoint](https://github.com/ieeeupsb/workshop-git/blob/master/ppt/Workshop%20Git.pptx?raw=true)
+Bem vindos ao workshop de git 😄 
 
 # Hands On
 1. [Instalação e Setup](https://github.com/ieeeupsb/workshop-git/wiki/01-Hands-On-(Git-setup)) (⌚️ 10 min) 
